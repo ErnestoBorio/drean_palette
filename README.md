@@ -18,8 +18,8 @@ Paleta de 16 colores (*Drean palette*).
 | 7 | `⬜` | White | `#FFFFFF` | `rgb(255, 255, 255)` |
 | 8 | `🟨` | Light Skin | `#FFDBAC` | `rgb(255, 219, 172)` |
 | 9 | `🟫` | Brown | `#8B4513` | `rgb(139, 69, 19)` |
-| 10 | `🟦` | Teal | `#008080` | `rgb(0, 128, 128)` |
-| 11 | `🟪` | Violet | `#8A2BE2` | `rgb(138, 43, 226)` |
+| 10 | `🟩` | Dark Green | `#008000` | `rgb(0, 128, 0)` |
+| 11 | `🟥` | Dark Red | `#800000` | `rgb(128, 0, 0)` |
 | 12 | `🟦` | Sky Blue | `#87CEEB` | `rgb(135, 206, 235)` |
 | 13 | `🟧` | Orange | `#FF8100` | `rgb(255, 129, 0)` |
 | 14 | `⬜` | Light Gray | `#ABABAB` | `rgb(171, 171, 171)` |
