@@ -1,10 +1,14 @@
-# Drean Palette
+# Drean Palettes
 
-Paleta de 16 colores (*Drean palette*).
+Colección de paletas de colores.
 
-![Drean Palette](paleta.png)
+## Drean16
 
-## Colores
+Paleta de 16 colores (*Drean16*).
+
+![Drean16](drean16.png)
+
+### Colores
 
 | # | Muestra | Nombre | Hex | RGB |
 |---|:---:|---|---|---|
@@ -25,7 +29,50 @@ Paleta de 16 colores (*Drean palette*).
 | 14 | `⬜` | Light Gray | `#ABABAB` | `rgb(171, 171, 171)` |
 | 15 | `⬛` | Dark Gray | `#575757` | `rgb(87, 87, 87)` |
 
-## Uso
+**JSON:** [`drean16.json`](drean16.json)
 
-La paleta se encuentra disponible en formato JSON en [`drean_palette.json`](drean_palette.json).
+## Drean32
+
+Paleta de 32 colores (*Drean32*).
+
+![Drean32](drean32.png)
+
+### Colores
+
+| # | Muestra | Nombre | Hex | RGB |
+|---|:---:|---|---|---|
+| 0 | `⬛` | Black | `#000000` | `rgb(0, 0, 0)` |
+| 1 | `⬛` | Dark Grey | `#444444` | `rgb(68, 68, 68)` |
+| 2 | `⬛` | Mid Grey | `#808080` | `rgb(128, 128, 128)` |
+| 3 | `⬜` | Light Grey | `#C0C0C0` | `rgb(192, 192, 192)` |
+| 4 | `⬜` | White | `#FFFFFF` | `rgb(255, 255, 255)` |
+| 5 | `🟫` | Dark Brown | `#542A0E` | `rgb(84, 42, 14)` |
+| 6 | `🟫` | Light Brown | `#A66B38` | `rgb(166, 107, 56)` |
+| 7 | `🟨` | Light Skin | `#E8B598` | `rgb(232, 181, 152)` |
+| 8 | `🟥` | Dark Burgundy | `#540D26` | `rgb(84, 13, 38)` |
+| 9 | `🟥` | Light Burgundy | `#A82A50` | `rgb(168, 42, 80)` |
+| 10 | `🟥` | Dark Red | `#C41818` | `rgb(196, 24, 24)` |
+| 11 | `🟥` | Light Red | `#FF605C` | `rgb(255, 96, 92)` |
+| 12 | `🟧` | Dark Orange | `#D95800` | `rgb(217, 88, 0)` |
+| 13 | `🟧` | Light Orange | `#FF9A24` | `rgb(255, 154, 36)` |
+| 14 | `🟨` | Dark Yellow | `#CCA800` | `rgb(204, 168, 0)` |
+| 15 | `🟨` | Light Yellow | `#FFF258` | `rgb(255, 242, 88)` |
+| 16 | `🟩` | Dark Lime | `#5A9410` | `rgb(90, 148, 16)` |
+| 17 | `🟩` | Light Lime | `#AFF03E` | `rgb(175, 240, 62)` |
+| 18 | `🟩` | Dark Green | `#107030` | `rgb(16, 112, 48)` |
+| 19 | `🟩` | Light Green | `#3CE074` | `rgb(60, 224, 116)` |
+| 20 | `🟩` | Mint | `#A6FFC8` | `rgb(166, 255, 200)` |
+| 21 | `🟦` | Dark Teal | `#0A5E5E` | `rgb(10, 94, 94)` |
+| 22 | `🟦` | Light Teal | `#32BDAE` | `rgb(50, 189, 174)` |
+| 23 | `🟦` | Dark Cyan | `#008B9E` | `rgb(0, 139, 158)` |
+| 24 | `🟦` | Light Cyan | `#5EEBFF` | `rgb(94, 235, 255)` |
+| 25 | `🟦` | Dark Blue | `#1A2AA6` | `rgb(26, 42, 166)` |
+| 26 | `🟦` | Light Blue | `#7596FF` | `rgb(117, 150, 255)` |
+| 27 | `🟪` | Dark Violet | `#5D1EB0` | `rgb(93, 30, 176)` |
+| 28 | `🟪` | Light Violet | `#BC7AFF` | `rgb(188, 122, 255)` |
+| 29 | `🟪` | Dark Magenta | `#AD168C` | `rgb(173, 22, 140)` |
+| 30 | `🟪` | Light Magenta | `#FF6BE2` | `rgb(255, 107, 226)` |
+| 31 | `🟥` | Hot Rose | `#F5388C` | `rgb(245, 56, 140)` |
+
+**JSON:** [`drean32.json`](drean32.json)
 
