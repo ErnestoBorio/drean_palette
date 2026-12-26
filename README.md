@@ -25,7 +25,7 @@ Paleta de 16 colores (*Drean16*).
 | 10 | `🟩` | Dark Green | `#008000` | `rgb(0, 128, 0)` |
 | 11 | `🟥` | Dark Red | `#800000` | `rgb(128, 0, 0)` |
 | 12 | `🟦` | Sky Blue | `#87CEEB` | `rgb(135, 206, 235)` |
-| 13 | `🟧` | Orange | `#FF8100` | `rgb(255, 129, 0)` |
+| 13 | `🟧` | Orange | `#FF8000` | `rgb(255, 128, 0)` |
 | 14 | `⬜` | Light Gray | `#ABABAB` | `rgb(171, 171, 171)` |
 | 15 | `⬛` | Dark Gray | `#575757` | `rgb(87, 87, 87)` |
 
