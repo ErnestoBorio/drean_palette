@@ -6,28 +6,22 @@
         "b": 0
     },
     {
-        "name": "Darker Grey",
-        "r": 58,
-        "g": 58,
-        "b": 58
+        "name": "Dark Grey",
+        "r": 68,
+        "g": 68,
+        "b": 68
     },
     {
-        "name": "Dark Grey",
-        "r": 104,
-        "g": 104,
-        "b": 104
+        "name": "Mid Grey",
+        "r": 128,
+        "g": 128,
+        "b": 128
     },
     {
         "name": "Light Grey",
-        "r": 152,
-        "g": 152,
-        "b": 152
-    },
-    {
-        "name": "Lighter Grey",
-        "r": 202,
-        "g": 202,
-        "b": 202
+        "r": 192,
+        "g": 192,
+        "b": 192
     },
     {
         "name": "White",
@@ -58,6 +52,12 @@
         "r": 245,
         "g": 198,
         "b": 160
+    },
+    {
+        "name": "Burgundy",
+        "r": 120,
+        "g": 0,
+        "b": 63
     },
     {
         "name": "Dark Red",

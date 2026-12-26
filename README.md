@@ -116,15 +116,15 @@ Paleta de 32 colores (*DreanB32*).
 | # | Muestra | Nombre | Hex | RGB |
 |---|:---:|---|---|---|
 | 0 | `⬛` | Black | `#000000` | `rgb(0, 0, 0)` |
-| 1 | `⬛` | Darker Grey | `#3A3A3A` | `rgb(58, 58, 58)` |
-| 2 | `⬛` | Dark Grey | `#686868` | `rgb(104, 104, 104)` |
-| 3 | `⬜` | Light Grey | `#989898` | `rgb(152, 152, 152)` |
-| 4 | `⬜` | Lighter Grey | `#CACACA` | `rgb(202, 202, 202)` |
-| 5 | `⬜` | White | `#FFFFFF` | `rgb(255, 255, 255)` |
-| 6 | `🟫` | Dark Brown | `#582E09` | `rgb(88, 46, 9)` |
-| 7 | `🟫` | Light Brown | `#905A32` | `rgb(144, 90, 50)` |
-| 8 | `🟨` | Dark Skin | `#C78C61` | `rgb(199, 140, 97)` |
-| 9 | `🟨` | Light Skin | `#F5C6A0` | `rgb(245, 198, 160)` |
+| 1 | `⬛` | Dark Grey | `#444444` | `rgb(68, 68, 68)` |
+| 2 | `⬛` | Mid Grey | `#808080` | `rgb(128, 128, 128)` |
+| 3 | `⬜` | Light Grey | `#C0C0C0` | `rgb(192, 192, 192)` |
+| 4 | `⬜` | White | `#FFFFFF` | `rgb(255, 255, 255)` |
+| 5 | `🟫` | Dark Brown | `#582E09` | `rgb(88, 46, 9)` |
+| 6 | `🟫` | Light Brown | `#905A32` | `rgb(144, 90, 50)` |
+| 7 | `🟨` | Dark Skin | `#C78C61` | `rgb(199, 140, 97)` |
+| 8 | `🟨` | Light Skin | `#F5C6A0` | `rgb(245, 198, 160)` |
+| 9 | `🟥` | Burgundy | `#78003F` | `rgb(120, 0, 63)` |
 | 10 | `🟥` | Dark Red | `#A81420` | `rgb(168, 20, 32)` |
 | 11 | `🟥` | Light Red | `#FF5A50` | `rgb(255, 90, 80)` |
 | 12 | `🟧` | Dark Orange | `#D96400` | `rgb(217, 100, 0)` |
