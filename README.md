@@ -139,12 +139,12 @@ Paleta de 32 colores (*DreanB32*).
 | 21 | `🟦` | Light Teal | `#2CC4AC` | `rgb(44, 196, 172)` |
 | 22 | `🟦` | Dark Cyan | `#0A8EB0` | `rgb(10, 142, 176)` |
 | 23 | `🟦` | Light Cyan | `#7CF0FF` | `rgb(124, 240, 255)` |
-| 24 | `🟦` | Dark Navy | `#10123A` | `rgb(16, 18, 58)` |
-| 25 | `🟦` | Light Navy | `#2E3A8C` | `rgb(46, 58, 140)` |
-| 26 | `🟦` | Dark Blue | `#1C3CC4` | `rgb(28, 60, 196)` |
-| 27 | `🟦` | Light Blue | `#5A82FF` | `rgb(90, 130, 255)` |
-| 28 | `🟪` | Dark Purple | `#5E1A90` | `rgb(94, 26, 144)` |
-| 29 | `🟪` | Light Purple | `#B468F0` | `rgb(180, 104, 240)` |
+| 24 | `🟦` | Navy | `#1C2268` | `rgb(28, 34, 104)` |
+| 25 | `🟦` | Dark Blue | `#1C3CC4` | `rgb(28, 60, 196)` |
+| 26 | `🟦` | Light Blue | `#5A82FF` | `rgb(90, 130, 255)` |
+| 27 | `🟪` | Dark Purple | `#5E1A90` | `rgb(94, 26, 144)` |
+| 28 | `🟪` | Light Purple | `#B468F0` | `rgb(180, 104, 240)` |
+| 29 | `🟪` | Magenta | `#A800B0` | `rgb(168, 0, 176)` |
 | 30 | `🟪` | Dark Pink | `#D8488C` | `rgb(216, 72, 140)` |
 | 31 | `🟪` | Light Pink | `#FFA8D4` | `rgb(255, 168, 212)` |
 
