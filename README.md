@@ -122,8 +122,8 @@ Paleta de 32 colores (*DreanB32*).
 | 4 | `⬜` | Lighter Grey | `#CACACA` | `rgb(202, 202, 202)` |
 | 5 | `⬜` | White | `#FFFFFF` | `rgb(255, 255, 255)` |
 | 6 | `🟫` | Dark Brown | `#582E09` | `rgb(88, 46, 9)` |
-| 7 | `🟫` | Light Brown | `#A87048` | `rgb(168, 112, 72)` |
-| 8 | `🟨` | Dark Skin | `#D79A6F` | `rgb(215, 154, 111)` |
+| 7 | `🟫` | Light Brown | `#905A32` | `rgb(144, 90, 50)` |
+| 8 | `🟨` | Dark Skin | `#C78C61` | `rgb(199, 140, 97)` |
 | 9 | `🟨` | Light Skin | `#F5C6A0` | `rgb(245, 198, 160)` |
 | 10 | `🟥` | Dark Red | `#A81420` | `rgb(168, 20, 32)` |
 | 11 | `🟥` | Light Red | `#FF5A50` | `rgb(255, 90, 80)` |
