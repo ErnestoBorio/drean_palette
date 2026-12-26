@@ -1,0 +1,194 @@
+[
+    {
+        "name": "Black",
+        "r": 0,
+        "g": 0,
+        "b": 0
+    },
+    {
+        "name": "Darker Grey",
+        "r": 58,
+        "g": 58,
+        "b": 58
+    },
+    {
+        "name": "Dark Grey",
+        "r": 104,
+        "g": 104,
+        "b": 104
+    },
+    {
+        "name": "Light Grey",
+        "r": 152,
+        "g": 152,
+        "b": 152
+    },
+    {
+        "name": "Lighter Grey",
+        "r": 202,
+        "g": 202,
+        "b": 202
+    },
+    {
+        "name": "White",
+        "r": 255,
+        "g": 255,
+        "b": 255
+    },
+    {
+        "name": "Dark Brown",
+        "r": 90,
+        "g": 44,
+        "b": 16
+    },
+    {
+        "name": "Light Brown",
+        "r": 168,
+        "g": 112,
+        "b": 72
+    },
+    {
+        "name": "Dark Skin",
+        "r": 216,
+        "g": 154,
+        "b": 112
+    },
+    {
+        "name": "Light Skin",
+        "r": 255,
+        "g": 220,
+        "b": 192
+    },
+    {
+        "name": "Dark Red",
+        "r": 168,
+        "g": 20,
+        "b": 32
+    },
+    {
+        "name": "Light Red",
+        "r": 255,
+        "g": 90,
+        "b": 80
+    },
+    {
+        "name": "Dark Orange",
+        "r": 217,
+        "g": 100,
+        "b": 0
+    },
+    {
+        "name": "Light Orange",
+        "r": 255,
+        "g": 168,
+        "b": 74
+    },
+    {
+        "name": "Dark Yellow",
+        "r": 212,
+        "g": 172,
+        "b": 0
+    },
+    {
+        "name": "Light Yellow",
+        "r": 255,
+        "g": 240,
+        "b": 106
+    },
+    {
+        "name": "Dark Lime",
+        "r": 127,
+        "g": 168,
+        "b": 26
+    },
+    {
+        "name": "Light Lime",
+        "r": 180,
+        "g": 238,
+        "b": 60
+    },
+    {
+        "name": "Dark Green",
+        "r": 26,
+        "g": 122,
+        "b": 42
+    },
+    {
+        "name": "Light Green",
+        "r": 88,
+        "g": 220,
+        "b": 92
+    },
+    {
+        "name": "Dark Teal",
+        "r": 10,
+        "g": 94,
+        "b": 94
+    },
+    {
+        "name": "Light Teal",
+        "r": 44,
+        "g": 196,
+        "b": 172
+    },
+    {
+        "name": "Dark Cyan",
+        "r": 10,
+        "g": 142,
+        "b": 176
+    },
+    {
+        "name": "Light Cyan",
+        "r": 124,
+        "g": 240,
+        "b": 255
+    },
+    {
+        "name": "Dark Navy",
+        "r": 16,
+        "g": 18,
+        "b": 58
+    },
+    {
+        "name": "Light Navy",
+        "r": 46,
+        "g": 58,
+        "b": 140
+    },
+    {
+        "name": "Dark Blue",
+        "r": 28,
+        "g": 60,
+        "b": 196
+    },
+    {
+        "name": "Light Blue",
+        "r": 90,
+        "g": 130,
+        "b": 255
+    },
+    {
+        "name": "Dark Purple",
+        "r": 94,
+        "g": 26,
+        "b": 144
+    },
+    {
+        "name": "Light Purple",
+        "r": 180,
+        "g": 104,
+        "b": 240
+    },
+    {
+        "name": "Dark Pink",
+        "r": 216,
+        "g": 72,
+        "b": 140
+    },
+    {
+        "name": "Light Pink",
+        "r": 255,
+        "g": 168,
+        "b": 212
+    }
+]

@@ -104,3 +104,48 @@ Paleta de 16 colores (*DreanB16*).
 | 15 | `🟪` | Pink | `#FF7AB8` | `rgb(255, 122, 184)` |
 
 **JSON:** [`dreanb16.json`](dreanb16.json)
+
+## DreanB32
+
+Paleta de 32 colores (*DreanB32*).
+
+![DreanB32](dreanb32.png)
+
+### Colores
+
+| # | Muestra | Nombre | Hex | RGB |
+|---|:---:|---|---|---|
+| 0 | `⬛` | Black | `#000000` | `rgb(0, 0, 0)` |
+| 1 | `⬛` | Darker Grey | `#3A3A3A` | `rgb(58, 58, 58)` |
+| 2 | `⬛` | Dark Grey | `#686868` | `rgb(104, 104, 104)` |
+| 3 | `⬜` | Light Grey | `#989898` | `rgb(152, 152, 152)` |
+| 4 | `⬜` | Lighter Grey | `#CACACA` | `rgb(202, 202, 202)` |
+| 5 | `⬜` | White | `#FFFFFF` | `rgb(255, 255, 255)` |
+| 6 | `🟫` | Dark Brown | `#5A2C10` | `rgb(90, 44, 16)` |
+| 7 | `🟫` | Light Brown | `#A87048` | `rgb(168, 112, 72)` |
+| 8 | `🟨` | Dark Skin | `#D89A70` | `rgb(216, 154, 112)` |
+| 9 | `🟨` | Light Skin | `#FFDCC0` | `rgb(255, 220, 192)` |
+| 10 | `🟥` | Dark Red | `#A81420` | `rgb(168, 20, 32)` |
+| 11 | `🟥` | Light Red | `#FF5A50` | `rgb(255, 90, 80)` |
+| 12 | `🟧` | Dark Orange | `#D96400` | `rgb(217, 100, 0)` |
+| 13 | `🟧` | Light Orange | `#FFA84A` | `rgb(255, 168, 74)` |
+| 14 | `🟨` | Dark Yellow | `#D4AC00` | `rgb(212, 172, 0)` |
+| 15 | `🟨` | Light Yellow | `#FFF06A` | `rgb(255, 240, 106)` |
+| 16 | `🟩` | Dark Lime | `#7FA81A` | `rgb(127, 168, 26)` |
+| 17 | `🟩` | Light Lime | `#B4EE3C` | `rgb(180, 238, 60)` |
+| 18 | `🟩` | Dark Green | `#1A7A2A` | `rgb(26, 122, 42)` |
+| 19 | `🟩` | Light Green | `#58DC5C` | `rgb(88, 220, 92)` |
+| 20 | `🟦` | Dark Teal | `#0A5E5E` | `rgb(10, 94, 94)` |
+| 21 | `🟦` | Light Teal | `#2CC4AC` | `rgb(44, 196, 172)` |
+| 22 | `🟦` | Dark Cyan | `#0A8EB0` | `rgb(10, 142, 176)` |
+| 23 | `🟦` | Light Cyan | `#7CF0FF` | `rgb(124, 240, 255)` |
+| 24 | `🟦` | Dark Navy | `#10123A` | `rgb(16, 18, 58)` |
+| 25 | `🟦` | Light Navy | `#2E3A8C` | `rgb(46, 58, 140)` |
+| 26 | `🟦` | Dark Blue | `#1C3CC4` | `rgb(28, 60, 196)` |
+| 27 | `🟦` | Light Blue | `#5A82FF` | `rgb(90, 130, 255)` |
+| 28 | `🟪` | Dark Purple | `#5E1A90` | `rgb(94, 26, 144)` |
+| 29 | `🟪` | Light Purple | `#B468F0` | `rgb(180, 104, 240)` |
+| 30 | `🟪` | Dark Pink | `#D8488C` | `rgb(216, 72, 140)` |
+| 31 | `🟪` | Light Pink | `#FFA8D4` | `rgb(255, 168, 212)` |
+
+**JSON:** [`dreanb32.json`](dreanb32.json)
