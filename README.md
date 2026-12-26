@@ -76,3 +76,31 @@ Paleta de 32 colores (*Drean32*).
 
 **JSON:** [`drean32.json`](drean32.json)
 
+## DreanB16
+
+Paleta de 16 colores (*DreanB16*).
+
+![DreanB16](dreanb16.png)
+
+### Colores
+
+| # | Muestra | Nombre | Hex | RGB |
+|---|:---:|---|---|---|
+| 0 | `⬛` | Black | `#000000` | `rgb(0, 0, 0)` |
+| 1 | `⬛` | Dark Grey | `#555555` | `rgb(85, 85, 85)` |
+| 2 | `⬜` | Light Grey | `#B0B0B0` | `rgb(176, 176, 176)` |
+| 3 | `⬜` | White | `#FFFFFF` | `rgb(255, 255, 255)` |
+| 4 | `🟫` | Brown | `#8A4B20` | `rgb(138, 75, 32)` |
+| 5 | `🟨` | Light Skin | `#F5C6A0` | `rgb(245, 198, 160)` |
+| 6 | `🟥` | Red | `#E02020` | `rgb(224, 32, 32)` |
+| 7 | `🟧` | Orange | `#FF8A1A` | `rgb(255, 138, 26)` |
+| 8 | `🟨` | Yellow | `#FFE030` | `rgb(255, 224, 48)` |
+| 9 | `🟩` | Green | `#2FB83A` | `rgb(47, 184, 58)` |
+| 10 | `🟦` | Teal | `#0F8F8C` | `rgb(15, 143, 140)` |
+| 11 | `🟦` | Cyan | `#40E0F0` | `rgb(64, 224, 240)` |
+| 12 | `🟦` | Dark Blue | `#1A1F5C` | `rgb(26, 31, 92)` |
+| 13 | `🟦` | Blue | `#2448D8` | `rgb(36, 72, 216)` |
+| 14 | `🟪` | Purple | `#8A30C0` | `rgb(138, 48, 192)` |
+| 15 | `🟪` | Pink | `#FF7AB8` | `rgb(255, 122, 184)` |
+
+**JSON:** [`dreanb16.json`](dreanb16.json)
